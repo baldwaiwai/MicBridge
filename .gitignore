@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Packages/
+
+# Xcode
+DerivedData/
+build/
+*.xcuserstate
+xcuserdata/
+*.xcscmblueprint
+
+# App artifacts
+*.app
+*.ipa
+*.dSYM
+*.zip
+
+# Local configuration
+.env
+.env.*
+*.local
